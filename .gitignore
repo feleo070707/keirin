@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+racer_db.csv
+score_snapshots.pkl
+processed_kaisai.json
+keirin_results.db
+winticket_kaisai_cache.json
+out/
